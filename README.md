@@ -90,6 +90,15 @@ solstice-terminal/
     ├── index.html
     ├── login.html
     └── terminal.html
-```
+
+Uses
+
+Currently, I have expanded the terminal to test and predict:
+
+- Climate: Weather patterns, temperature changes, and rainfall probabilities.
+- Economics & Finance: Market trends, portfolio risk, and possible economic outcomes.
+- Sports & Games: Game outcomes, player performance, and win probabilities.
+- Mathematics: Hypothesis testing, probability distributions, and how changing inputs affect results.
+- Model Training: Training and testing predictive models to improve their accuracy.
 
 All computation runs in Python.
