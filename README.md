@@ -2,7 +2,7 @@
 
 Monte Carlo simulation platform for modeling uncertainty and probabilistic outcomes across any domain.
 
-Main methods: Bayesian inference, MCMC sampling, and hypothesis testing, with 3D model visualization built with physics-based entropy. 
+Main methods: Bayesian inference, MCMC sampling, and hypothesis testing, with 3D model visualization built with entropy. 
 
 Paper Citations:  
 
@@ -62,34 +62,6 @@ Physics and chemistry foundations of the sampling math (4)
   
     24. Jaynes, E. T. (1957). Information theory and statistical mechanics. Physical Review, 106(4), 620-630. https://doi.org/10.1103/PhysRev.106.620
 
-## Structure
-
-```
-solstice-terminal/
-├── README.md
-├── requirements.txt
-├── backend/
-│   └── app.py              # Flask server (all computation server-side)
-├── frontend/
-│   ├── index.html           # Landing page
-│   ├── login.html           # Login form (posts to server, SHA-256 hashed)
-│   └── terminal.html        # Terminal UI (calls API endpoints, no local computation)
-├── engine/
-│   └── src/
-│       ├── mc/              # Monte Carlo engine
-│       │   ├── gbm.py       # Geometric Brownian Motion (stock/crypto simulation)
-│       │   ├── sampler.py   # MCMC, importance sampling
-│       │   ├── cards.py     # Deck simulation, poker probabilities
-│       │   └── sports.py    # Poisson match outcomes, Elo ratings
-│       └── prob/            # Probability & statistics
-│           ├── bayes.py     # Beta-Bernoulli conjugate Bayesian updating
-│           ├── hypothesis.py # Probabilistic/Deflated Sharpe Ratio
-│           ├── calibration.py # Brier score, reliability diagrams
-│           └── distributions.py # Normal fitting, KDE, mixture models
-└── templates/               # HTML templates for Flask
-    ├── index.html
-    ├── login.html
-    └── terminal.html
 
 Uses
 
